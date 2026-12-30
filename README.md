@@ -165,6 +165,7 @@ An **AI gateway** sits in the request path between an application and one or mor
 | [Microsoft Foundry Agent Tracing](https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-agent-concept) | 🔒 Commercial  | Microsoft Foundry Agent Tracing captures agent inputs, outputs, tools, retries, latency, and cost with OpenTelemetry and stores traces in Azure Monitor Application Insights.                                                            |
 | [Agentuity](https://agentuity.com/product/observability)                                                              | 🔒 Commercial  | Agentuity is an agent cloud with automatic OpenTelemetry tracing, structured logs, session timelines, production evaluations, token and cost attribution, and live deployment debugging.                                                |
 | [Traccia](https://github.com/traccia-ai/traccia)                                                                      | 🔵 Open core   | Traccia is an OpenTelemetry-native SDK and platform for agent tracing, token and cost tracking, registry, policy monitoring, governance evidence, and export to compatible backends. [Docs](https://traccia.ai/docs)                      |
+| [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) | 🟢 Open source | NeoMundi groups observed n8n workflow steps into missions and compares corresponding steps across runs using a local replay fixture. |
 
 ## Cost, Latency, and Inference Performance Monitoring
 
